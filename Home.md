@@ -43,6 +43,40 @@
 
 ![](https://github.com/YerayLlorca/UF3A4-WORDPRESS/blob/main/Captura%2011.PNG)
 
-12. 
+12. Buscamos en Google descargar wordpress y le damos a instalar
 
 ![](https://github.com/YerayLlorca/UF3A4-WORDPRESS/blob/main/Captura%2012.PNG)
+
+# Instalación Wordpress en local.
+
+1. Copiamos la carpeta instalada de wordpress al apartado de htdocs de la carpeta de xampp.
+
+![](https://github.com/YerayLlorca/UF3A4-WORDPRESS/blob/main/Captura%2013.PNG)
+
+2. Buscamos en google la dirección de la captura y le damos a enter.
+
+![](https://github.com/YerayLlorca/UF3A4-WORDPRESS/blob/main/Captura%2014.PNG)
+
+3. Una vez se nos abra la página le damos a "Vamos a ello !"
+
+![](https://github.com/YerayLlorca/UF3A4-WORDPRESS/blob/main/Captura%2015.PNG)
+
+4. Rellenamos los datos de la misma forma en este apartado.
+
+![](https://github.com/YerayLlorca/UF3A4-WORDPRESS/blob/main/Captura%2016.PNG)
+
+5. Le damos a ejecutar la instalación.
+
+![](https://github.com/YerayLlorca/UF3A4-WORDPRESS/blob/main/Captura%2017.PNG)
+
+6. Rellenamos con los datos que creamos necesarios.
+
+![](https://github.com/YerayLlorca/UF3A4-WORDPRESS/blob/main/Captura%2018.PNG)
+
+7. Le damos a acceder.
+
+![](https://github.com/YerayLlorca/UF3A4-WORDPRESS/blob/main/Captura%2019.PNG)
+
+8. Introducimos nuestros datos y entramos.
+
+![](https://github.com/YerayLlorca/UF3A4-WORDPRESS/blob/main/Captura%2020.PNG)
