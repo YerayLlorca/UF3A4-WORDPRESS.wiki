@@ -1,4 +1,4 @@
-# Welcome to the UF3A4-WORDPRESS wiki!
+# Instalación xampp
 1. Buscamos descargar xampp en google y le damos a descargar para windows.
 
 ![](https://github.com/YerayLlorca/UF3A4-WORDPRESS/blob/main/Captura%201.PNG)
