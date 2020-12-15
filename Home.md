@@ -19,7 +19,7 @@
 
 ![](https://github.com/YerayLlorca/UF3A4-WORDPRESS/blob/main/Captura%205.PNG)
 
-6. Elegimos la langua que queremos y le damos a siguiente.
+6. Elegimos la lengua que queremos y le damos a siguiente.
 
 ![](https://github.com/YerayLlorca/UF3A4-WORDPRESS/blob/main/Captura%206.PNG)
 
