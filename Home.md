@@ -49,6 +49,12 @@
 
 # Instalación Wordpress en local.
 
+Para empezar seguiremos los pasos que hay en la página oficial de wordpress: 
+https://wordpress.org/support/article/first-steps-with-wordpress/
+
+Este manual se ha sacado a partir del manual de la página oficial de WordPress: 
+https://wordpress.org/support/article/how-to-install-wordpress/
+
 1. Copiamos la carpeta instalada de wordpress al apartado de htdocs de la carpeta de xampp.
 
 ![](https://github.com/YerayLlorca/UF3A4-WORDPRESS/blob/main/Captura%2013.PNG)
