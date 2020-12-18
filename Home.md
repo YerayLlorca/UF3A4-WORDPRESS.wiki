@@ -86,3 +86,13 @@ https://wordpress.org/support/article/how-to-install-wordpress/
 8. Introducimos nuestros datos y entramos.
 
 ![](https://github.com/YerayLlorca/UF3A4-WORDPRESS/blob/main/Captura%2020.PNG)
+
+# Documentación técnica.
+
+
+# Glosario.
+## Back and End y ruta de acceso.
+Para poder acceder al Back and end deberemos de escribir esta url "localhost/wordpress/wp-admin/", una vez introducida nos pedirá el usuario y la contraseña y ya estaremos dentro.
+
+## Front end y ruta de acceso
+Para poder acceder al front end tendressmos que poner la siguiente URL teniendo la aplicación de xampp abierta. 
