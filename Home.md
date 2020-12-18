@@ -91,11 +91,31 @@ https://wordpress.org/support/article/how-to-install-wordpress/
 * Una opción sería crearlo en local sobre un servidor XAMPP o LAMPP y posteriormente subirlo a un hosting .
 * Otra opción que ha tenido mucho éxito es hacer uso de algunas empresas de hosting que ya proveen una lista de CMS a instalar (Wordpress, Joomla) facilitándote el proceso. Ejemplo de estas empresas de hosting sería hostinger , 1&1 o cdmon. Por ejemplo, una de las ventajas de estas empresas es que ofrece en un solo clic, desde tu panel de control la posibilidad de instalar tus aplicaciones preferidas, para configurar y publicar tu web de forma fácil y rápida. Incluso te permiten mediante una demo online probar dichas CMS
 
-
-
 # Glosario.
 ## Back and End y ruta de acceso.
 Para poder acceder al Back and end deberemos de escribir esta url "localhost/wordpress/wp-admin/", una vez introducida nos pedirá el usuario y la contraseña y ya estaremos dentro.
 
-## Front end y ruta de acceso
+## Front end y ruta de acceso.
 Para poder acceder al front end tendressmos que poner la siguiente URL teniendo la aplicación de xampp abierta. 
+
+## Data base.
+Para entrar a la data base deberemos introducir esta url "http://localhost/phpmyadmin/server_databases.php"
+
+## HTDOCS
+Es donde se guardan los archivos de tu localhost en tu maquina física, la ruta es en el explorador de archivos en el disco c: "xampp/htdocs"
+
+## PHP
+PHP (Hypertext Preprocessor) es un lenguaje de código abierto muy popular especialmente adecuado para el desarrollo web y que puede ser incrustado en HTML.
+
+## phpMyAdmin
+Para abrir php my admin introduciremos este url "http://localhost/phpmyadmin/"
+
+## Role
+Los roles de WordPress son las capacidades o permisos que tiene cada perfil de usuario en este CMS. De esta manera, podrás crear diferentes perfiles de usuario en tu web de manera que no todos tengan las mismas capacidades.
+
+## Web Server
+Un servidor web es un software que hace uso del HTTP (Hypertext Transfer Protocol) para almacenar los archivos que forman los sitios web y mostrarlos a los usuarios cuando estos lo solicitan. Por lo tanto, cualquier tipo de sitio web requiere de un servidor de este tipo.
+
+## Widgets
+Los widgets son una parte de WordPress que realiza una función específica: agregar contenido y estructura adicional en la barra lateral o pie de página.
+
